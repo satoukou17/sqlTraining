@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題001 集計関数</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題001</h1>
+
+<p>
+次のSQL文のうち、最も大きな値が得られるものを選びましょう。
+</p>
+
+<img
+  src="../images/quiz/q001/q001_q.png"
+  alt="問題001"
+  class="quiz-image"
+>
+
+<details>
+  <summary>💡 答え・解説を見る</summary>
+
+  <h2>✅ 正解：イ</h2>
+
+  <img
+    src="../images/quiz/q001/q001_a.png"
+    alt="問題001 解説"
+    class="quiz-image"
+  >
+
+  <hr>
+
+  <h2>📌 各選択肢の結果</h2>
+
+  <table>
+    <tr>
+      <th>選択肢</th>
+      <th>内容</th>
+      <th>結果</th>
+    </tr>
+
+    <tr>
+      <td>ア</td>
+      <td>AVG(数量)</td>
+      <td>2</td>
+    </tr>
+
+    <tr>
+      <td>イ</td>
+      <td>COUNT(*)</td>
+      <td>4</td>
+    </tr>
+
+    <tr>
+      <td>ウ</td>
+      <td>MAX(数量)</td>
+      <td>3</td>
+    </tr>
+
+    <tr>
+      <td>エ</td>
+      <td>SUM(数量)</td>
+      <td>3</td>
+    </tr>
+
+  </table>
+
+  <hr>
+
+  <h2>📚 この問題で覚えたいこと</h2>
+
+  <table>
+    <tr>
+      <th>関数</th>
+      <th>役割</th>
+    </tr>
+
+    <tr>
+      <td>COUNT()</td>
+      <td>件数（行数）を数える</td>
+    </tr>
+
+    <tr>
+      <td>AVG()</td>
+      <td>平均値を求める</td>
+    </tr>
+
+    <tr>
+      <td>MAX()</td>
+      <td>最大値を求める</td>
+    </tr>
+
+    <tr>
+      <td>SUM()</td>
+      <td>合計値を求める</td>
+    </tr>
+
+  </table>
+
+  <hr>
+
+  <h2>💡 実務での利用例</h2>
+
+  <pre>
+SELECT COUNT(*)
+FROM users;
+  </pre>
+
+  <p>
+  登録されているユーザー数を取得する。
+  </p>
+
+  <pre>
+SELECT SUM(amount)
+FROM sales;
+  </pre>
+
+  <p>
+  売上金額の合計を取得する。
+  </p>
+
+</details>
+
+<div class="page-nav">
+
+  <a href="index.html">
+    ← 問題一覧へ戻る
+  </a>
+
+  |
+
+  <span>次の問題作成待ち</span>
+
+</div>
+
+</body>
+</html>
