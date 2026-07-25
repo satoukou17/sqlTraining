@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題008 ORDER BY</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題008</h1>
+
+<p>
+ORDER BY句を使用した並び替えについての問題です。
+SQLの検索結果がどのような順番で表示されるかを理解しましょう。
+</p>
+
+<img
+  src="../images/quiz/q008/q008_q.png"
+  alt="問題008"
+  class="quiz-image"
+>
+
+<details>
+
+<summary>💡 答え・解説を見る</summary>
+
+<h2>✅ 正解：イ</h2>
+
+<img
+  src="../images/quiz/q008/q008_a.png"
+  alt="問題008 解説"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>📌 この問題のポイント</h2>
+
+<ul>
+  <li>ORDER BYは検索結果の表示順を指定する句です。</li>
+  <li><strong>ASC</strong>は昇順（小さい→大きい、A→Z）。</li>
+  <li><strong>DESC</strong>は降順（大きい→小さい、Z→A）。</li>
+  <li>並び替えはデータを変更するのではなく、表示順だけを変更します。</li>
+</ul>
+
+<hr>
+
+<h2>📚 この問題で覚えたいこと</h2>
+
+<table>
+
+<tr>
+<th>キーワード</th>
+<th>内容</th>
+</tr>
+
+<tr>
+<td>ORDER BY</td>
+<td>検索結果を並び替える</td>
+</tr>
+
+<tr>
+<td>ASC</td>
+<td>昇順（省略した場合のデフォルト）</td>
+</tr>
+
+<tr>
+<td>DESC</td>
+<td>降順</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>💡 実務では？</h2>
+
+<p>
+ORDER BYは実務で非常によく利用されます。
+例えば、最新の注文や売上ランキングを表示する場合によく使われます。
+</p>
+
+<pre>
+SELECT *
+FROM orders
+ORDER BY order_date DESC;
+</pre>
+
+<p>
+このSQLでは、新しい注文から順番に表示されます。
+管理画面や一覧画面では頻繁に利用される構文です。
+</p>
+
+<hr>
+
+<h2>🎯 ワンポイント</h2>
+
+<p>
+ORDER BYはSELECT文の最後に記述します。
+また、複数列を指定して並び替えることもできます。</p>
+
+<pre>
+ORDER BY department ASC,
+         salary DESC;
+</pre>
+
+<p>
+まず部署順に並び、その中で給与が高い順に表示されます。</p>
+
+<hr>
+
+<h2>📖 関連する学習ページ</h2>
+
+<ul>
+  <li><a href="../sql/select.html">SELECT文</a></li>
+  <li><a href="../sql/orderby.html">ORDER BY</a></li>
+</ul>
+
+</details>
+
+<div class="page-nav">
+
+<a href="q007.html">← 前の問題</a>
+
+|
+
+<a href="index.html">問題一覧</a>
+
+|
+
+<a href="q009.html">次の問題 →</a>
+
+</div>
+
+</body>
+</html>

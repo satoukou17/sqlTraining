@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題009 GROUP BY・HAVING</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題009</h1>
+
+<p>
+GROUP BY句とHAVING句を利用したSQLについての問題です。
+集計前に絞り込むのか、集計後に絞り込むのか、その違いを理解しましょう。
+</p>
+
+<img
+  src="../images/quiz/q009/q009_q.png"
+  alt="問題009"
+  class="quiz-image"
+>
+
+<details>
+
+<summary>💡 答え・解説を見る</summary>
+
+<h2>✅ 正解：イ</h2>
+
+<img
+  src="../images/quiz/q009/q009_a.png"
+  alt="問題009 解説"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>📌 この問題のポイント</h2>
+
+<ul>
+  <li>GROUP BYはデータをグループ化します。</li>
+  <li>HAVINGはグループ化した後の結果を条件で絞り込みます。</li>
+  <li>WHEREはグループ化する前のデータを絞り込みます。</li>
+</ul>
+
+<hr>
+
+<h2>📚 この問題で覚えたいこと</h2>
+
+<table>
+
+<tr>
+<th>キーワード</th>
+<th>内容</th>
+</tr>
+
+<tr>
+<td>GROUP BY</td>
+<td>同じ値ごとにグループ化する</td>
+</tr>
+
+<tr>
+<td>HAVING</td>
+<td>グループ化後の条件を指定する</td>
+</tr>
+
+<tr>
+<td>WHERE</td>
+<td>グループ化前の条件を指定する</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>💡 実務では？</h2>
+
+<p>
+HAVINGは売上分析や集計レポートでよく利用されます。</p>
+
+<pre>
+SELECT department,
+       COUNT(*)
+FROM employees
+GROUP BY department
+HAVING COUNT(*) >= 10;
+</pre>
+
+<p>
+このSQLでは、社員が10人以上いる部署だけを表示しています。</p>
+
+<hr>
+
+<h2>🎯 ワンポイント</h2>
+
+<p>
+初心者が最も混乱しやすいのが<strong>WHEREとHAVINGの違い</strong>です。</p>
+
+<table>
+
+<tr>
+<th>句</th>
+<th>対象</th>
+</tr>
+
+<tr>
+<td>WHERE</td>
+<td>レコード（集計前）</td>
+</tr>
+
+<tr>
+<td>HAVING</td>
+<td>グループ（集計後）</td>
+</tr>
+
+</table>
+
+<p>
+「集計前ならWHERE」「集計後ならHAVING」と覚えておくと、試験でも実務でも迷いにくくなります。
+</p>
+
+<hr>
+
+<h2>📖 関連する学習ページ</h2>
+
+<ul>
+  <li><a href="../sql/groupby.html">GROUP BY</a></li>
+  <li><a href="../sql/having.html">HAVING</a></li>
+  <li><a href="../sql/count.html">COUNT関数</a></li>
+</ul>
+
+</details>
+
+<div class="page-nav">
+
+<a href="q008.html">← 前の問題</a>
+
+|
+
+<a href="index.html">問題一覧</a>
+
+|
+
+<a href="q010.html">次の問題 →</a>
+
+</div>
+
+</body>
+</html>

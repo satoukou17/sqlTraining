@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題006 VIEW（ビュー）</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題006</h1>
+
+<p>
+リレーショナルデータベースの<strong>ビュー（VIEW）</strong>を作成するSQLについての問題です。
+SQLの実行だけでなく、「VIEWを作成する構文」を理解しているかが問われます。
+</p>
+
+<img
+  src="../images/quiz/q006/q006_q.png"
+  alt="問題006"
+  class="quiz-image"
+>
+
+<details>
+
+<summary>💡 答え・解説を見る</summary>
+
+<h2>✅ 正解：エ（SELECT）</h2>
+
+<img
+  src="../images/quiz/q006/q006_a.png"
+  alt="問題006 解説"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>📌 この問題のポイント</h2>
+
+<ul>
+  <li>VIEWは、SELECT文の検索結果を仮想的なテーブルとして扱う機能です。</li>
+  <li>CREATE VIEWの後には、ビュー名とSELECT文を書きます。</li>
+  <li>SELECT以外（INSERT・GRANT・SCHEMA）はビューを定義するためには使用しません。</li>
+</ul>
+
+<hr>
+
+<h2>📚 この問題で覚えたいこと</h2>
+
+<table>
+
+<tr>
+<th>キーワード</th>
+<th>内容</th>
+</tr>
+
+<tr>
+<td>VIEW</td>
+<td>SELECT文を保存した仮想テーブル</td>
+</tr>
+
+<tr>
+<td>CREATE VIEW</td>
+<td>ビューを作成するSQL</td>
+</tr>
+
+<tr>
+<td>SELECT</td>
+<td>ビューに表示するデータを定義する</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>💡 実務では？</h2>
+
+<p>
+実務では、複雑なSELECT文を毎回書く代わりにVIEWとして保存することがあります。
+よく使う検索結果をまとめておくことで、SQLをシンプルに記述できます。
+</p>
+
+<pre>
+CREATE VIEW employee_list AS
+
+SELECT
+    employee_id,
+    employee_name,
+    department_name
+FROM employees;
+</pre>
+
+<p>
+作成したビューは通常のテーブルと同じように検索できます。</p>
+
+<pre>
+SELECT *
+FROM employee_list;
+</pre>
+
+<hr>
+
+<h2>🎯 ワンポイント</h2>
+
+<p>
+VIEWはデータを保持するテーブルではなく、「SELECT文を保存したもの」です。
+元のテーブルのデータが更新されると、ビューの内容も最新の状態で表示されます。
+</p>
+
+<hr>
+
+<h2>📖 関連する学習ページ</h2>
+
+<p>
+この問題で登場したSQLの基本は、以下のページで復習できます。</p>
+
+<ul>
+  <li><a href="../sql/select.html">SELECT文</a></li>
+</ul>
+
+<p>
+※ VIEWについては、今後追加予定の<strong>発展編（データベースオブジェクト）</strong>で詳しく学習します。</p>
+
+</details>
+
+<div class="page-nav">
+
+<a href="q005.html">← 前の問題</a>
+
+|
+
+<a href="index.html">問題一覧</a>
+
+|
+
+<a href="q007.html">次の問題 →</a>
+
+</div>
+
+</body>
+</html>

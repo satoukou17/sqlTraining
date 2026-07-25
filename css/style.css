@@ -1,121 +1,417 @@
-/* =========================
-   共通レイアウト
-========================= */
+/* =====================================================
+   SQL研修サイト 共通スタイル
+===================================================== */
+
+
+/* =====================================================
+   リセット
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   共通
+===================================================== */
 
 body {
-  font-family: sans-serif;
-  max-width: 900px;
-  margin: auto;
-  padding: 30px;
-  line-height: 1.6;
-  background-color: #fafafa;
+    font-family: "Yu Gothic UI", "Meiryo", sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    line-height: 1.8;
+
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px;
 }
 
-/* =========================
+
+/* =====================================================
    見出し
-========================= */
+===================================================== */
 
 h1 {
-  color: #333;
+    font-size: 2rem;
+    color: #1f2937;
+
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+
+    border-bottom: 4px solid #2563eb;
 }
 
-/* =========================
-   コード表示
-========================= */
+h2 {
 
-pre {
-  background: #272822;
-  color: #f8f8f2;
-  padding: 15px;
-  border-radius: 8px;
-  overflow-x: auto;
+    margin-top: 45px;
+    margin-bottom: 18px;
+
+    padding-left: 12px;
+
+    border-left: 6px solid #2563eb;
+
+    color: #1e3a8a;
 }
 
-/* =========================
+
+/* =====================================================
+   段落
+===================================================== */
+
+p {
+
+    margin: 18px 0;
+
+}
+
+
+/* =====================================================
+   リスト
+===================================================== */
+
+ul {
+
+    margin-left: 30px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+
+}
+
+li{
+    margin-bottom:8px;
+}
+
+
+/* =====================================================
    ナビゲーション
-========================= */
+===================================================== */
 
-nav {
-  margin-bottom: 20px;
+nav{
+
+    background:white;
+
+    padding:15px 20px;
+
+    border-radius:10px;
+
+    margin-bottom:35px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
 }
 
-/* =========================
+nav a{
+
+    color:#2563eb;
+
+    font-weight:bold;
+
+    text-decoration:none;
+
+}
+
+nav a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+/* =====================================================
    リンク
-========================= */
+===================================================== */
 
-a {
-  text-decoration: none;
-  color: #007bff;
+a{
+
+    color:#2563eb;
+
+    text-decoration:none;
+
 }
 
-a:hover {
-  text-decoration: underline;
+a:hover{
+
+    text-decoration:underline;
+
 }
 
-/* =========================
-   detailsタグ
-========================= */
 
-details {
-  margin-top: 10px;
+/* =====================================================
+   コード(SQL)
+===================================================== */
+
+pre{
+
+    background:#272822;
+
+    color:#f8f8f2;
+
+    padding:18px;
+
+    border-radius:10px;
+
+    overflow-x:auto;
+
+    margin:20px 0;
+
+    font-size:15px;
+
 }
 
-/* =========================
+
+/* =====================================================
    テーブル
-========================= */
+===================================================== */
 
-table {
-  border-collapse: collapse;
-  margin-top: 10px;
-  width: 100%;
-  background-color: white;
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin:25px 0;
+
+    background:white;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+
 }
 
-th,
-td {
-  border: 1px solid #ccc;
-  padding: 8px 12px;
+th{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:12px;
+
 }
 
-th {
-  background-color: #f0f0f0;
+td{
+
+    padding:12px;
+
+    border:1px solid #ddd;
+
 }
 
-/* =========================
-   ページ下部ナビ
-========================= */
+tr:nth-child(even){
 
-.page-nav {
-  margin-top: 30px;
+    background:#f9fafb;
+
 }
 
 
-/* =========================
-  クイズ一覧
-========================= */
+/* =====================================================
+   区切り線
+===================================================== */
 
-.card-container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
+hr{
+
+    margin:45px 0;
+
+    border:none;
+
+    border-top:1px solid #ddd;
+
 }
 
-.card {
-  width: 280px;
-  padding: 20px;
-  background: white;
-  border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+/* =====================================================
+   details
+===================================================== */
+
+details{
+
+    margin-top:25px;
+
+    margin-bottom:25px;
+
+    background:white;
+
+    border-radius:10px;
+
+    padding:15px 20px;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
 }
 
-.card h3 {
-  margin-top: 0;
+summary{
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    color:#2563eb;
+
+    font-size:17px;
+
 }
 
-/* クイズ画像 */
-.quiz-image {
-  max-width: 100%;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  margin: 15px 0;
+
+/* =====================================================
+   クイズ画像
+===================================================== */
+
+.quiz-image{
+
+    display:block;
+
+    margin:30px auto;
+
+    max-width:100%;
+
+    border-radius:10px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.15);
+
+}
+
+
+/* =====================================================
+   ページ送り
+===================================================== */
+
+.page-nav{
+
+    margin-top:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.page-nav a{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    transition:.2s;
+
+}
+
+.page-nav a:hover{
+
+    background:#1d4ed8;
+
+    text-decoration:none;
+
+}
+
+
+/* =====================================================
+   ボタン風リンク
+===================================================== */
+
+.button{
+
+    display:inline-block;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    transition:.2s;
+
+}
+
+.button:hover{
+
+    background:#1d4ed8;
+
+    text-decoration:none;
+
+}
+
+
+/* =====================================================
+   カード
+===================================================== */
+
+.card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    margin:20px 0;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+
+}
+
+
+/* =====================================================
+   フッター
+===================================================== */
+
+footer{
+
+    margin-top:80px;
+
+    text-align:center;
+
+    color:#777;
+
+}
+
+
+/* =====================================================
+   レスポンシブ
+===================================================== */
+
+@media(max-width:768px){
+
+body{
+
+    padding:20px;
+
+}
+
+h1{
+
+    font-size:28px;
+
+}
+
+.page-nav{
+
+    flex-direction:column;
+
+}
+
+table{
+
+    display:block;
+
+    overflow:auto;
+
+}
+
 }
