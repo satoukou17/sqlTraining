@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題004 SELECT文の実行結果</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題004</h1>
+
+<p>
+注文表と製品表を結合したとき、SELECT文の実行結果がどうなるかを考える問題です。
+SQLを書く力だけでなく、「SQLを読んで結果を予測する力」が問われます。
+</p>
+
+<img
+  src="../images/quiz/q004/q004_q.png"
+  alt="問題004"
+  class="quiz-image"
+>
+
+<details>
+
+<summary>💡 答え・解説を見る</summary>
+
+<h2>✅ 正解：ウ</h2>
+
+<img
+  src="../images/quiz/q004/q004_a.png"
+  alt="問題004 解説"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>📌 この問題のポイント</h2>
+
+<ul>
+  <li>注文表と製品表は<strong>製品コード</strong>で結合されています。</li>
+  <li>SELECT句では<strong>製品名</strong>と<strong>数量</strong>だけを取得しています。</li>
+  <li>結合した後に、SELECTで指定した列だけが結果として表示されます。</li>
+</ul>
+
+<hr>
+
+<h2>📚 この問題で覚えたいこと</h2>
+
+<table>
+
+<tr>
+<th>キーワード</th>
+<th>内容</th>
+</tr>
+
+<tr>
+<td>SELECT</td>
+<td>表示する列を指定する</td>
+</tr>
+
+<tr>
+<td>FROM</td>
+<td>検索対象となるテーブルを指定する</td>
+</tr>
+
+<tr>
+<td>WHERE</td>
+<td>結合条件・検索条件を書く</td>
+</tr>
+
+<tr>
+<td>結合（JOIN）</td>
+<td>関連するテーブルを1つの表として扱う</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>💡 実務では？</h2>
+
+<p>
+実務では、商品の名称は商品マスタ、注文情報は注文テーブルというように分かれて管理されていることがほとんどです。
+そのため、必要な情報を取得する際にはテーブルを結合するSQLを頻繁に使用します。
+</p>
+
+<pre>
+SELECT p.product_name,
+       o.quantity
+FROM orders o
+INNER JOIN products p
+  ON o.product_id = p.product_id;
+</pre>
+
+<p>
+このようなSQLは受注管理や在庫管理システムで日常的に利用されています。
+</p>
+
+<hr>
+
+<h2>🎯 ワンポイント</h2>
+
+<p>
+試験では「SQLを書けるか」だけでなく、「SQLを見て実行結果をイメージできるか」も重要です。
+SELECT句・FROM句・WHERE句を上から順番に読む癖をつけると、実行結果を予測しやすくなります。
+</p>
+
+</details>
+
+<h2>📖 関連する学習ページ</h2>
+
+<ul>
+  <li><a href="../sql/select.html">SELECT文</a></li>
+  <li><a href="../sql/where.html">WHERE句</a></li>
+</ul>
+
+<p>
+※ JOIN構文は発展編で詳しく学習します。
+</p>
+
+<div class="page-nav">
+
+<a href="q003.html">← 前の問題</a>
+
+|
+
+<a href="index.html">問題一覧</a>
+
+|
+
+<a href="q005.html">次の問題 →</a>
+
+</div>
+
+</body>
+</html>

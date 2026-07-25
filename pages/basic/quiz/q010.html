@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題010 サブクエリ（副問い合わせ）</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題010</h1>
+
+<p>
+サブクエリ（副問い合わせ）を利用したSQLについての問題です。
+SQLの実行順序を理解しているかがポイントになります。
+</p>
+
+<img
+  src="../images/quiz/q010/q010_q.png"
+  alt="問題010"
+  class="quiz-image"
+>
+
+<details>
+
+<summary>💡 答え・解説を見る</summary>
+
+<h2>✅ 正解・解説①</h2>
+
+<img
+  src="../images/quiz/q010/q010_a1.png"
+  alt="問題010 解説1"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>✅ 正解・解説②</h2>
+
+<img
+  src="../images/quiz/q010/q010_a2.png"
+  alt="問題010 解説2"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>📌 この問題のポイント</h2>
+
+<ul>
+  <li>サブクエリとは、SQL文の中に書かれたSQL文のことです。</li>
+  <li>内側のSELECT（サブクエリ）が先に実行され、その結果を使って外側のSELECTが実行されます。</li>
+  <li>SQLを読むときは、内側から順番に考えることが重要です。</li>
+</ul>
+
+<hr>
+
+<h2>📚 この問題で覚えたいこと</h2>
+
+<table>
+
+<tr>
+<th>キーワード</th>
+<th>内容</th>
+</tr>
+
+<tr>
+<td>サブクエリ</td>
+<td>SQLの中に書くSQL</td>
+</tr>
+
+<tr>
+<td>実行順序</td>
+<td>内側のSELECT → 外側のSELECT</td>
+</tr>
+
+<tr>
+<td>IN</td>
+<td>サブクエリの結果を条件として利用できる</td>
+</tr>
+
+<tr>
+<td>集計関数</td>
+<td>MAX・MIN・AVGなどもサブクエリで利用できる</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>💡 実務では？</h2>
+
+<p>
+サブクエリは、「平均以上の社員」や「最も売れた商品」など、他の検索結果を条件として利用したい場合によく使われます。
+</p>
+
+<pre>
+SELECT employee_name
+FROM employees
+WHERE salary >
+(
+    SELECT AVG(salary)
+    FROM employees
+);
+</pre>
+
+<p>
+このSQLでは、「平均給与より高い社員」を取得しています。
+実務でも分析やレポート作成でよく利用される構文です。
+</p>
+
+<hr>
+
+<h2>🎯 ワンポイント</h2>
+
+<p>
+サブクエリが出てきたら、まず<strong>一番内側のSELECT</strong>から読む癖を付けましょう。</p>
+
+<p>
+
+SQLは
+
+</p>
+
+<pre>
+① サブクエリ実行
+        ↓
+② 結果を取得
+        ↓
+③ 外側のSELECT実行
+</pre>
+
+<p>
+という流れで処理されます。
+</p>
+
+<hr>
+
+<h2>📖 関連する学習ページ</h2>
+
+<ul>
+  <li><a href="../sql/select.html">SELECT文</a></li>
+  <li><a href="../sql/where.html">WHERE句</a></li>
+  <li><a href="../sql/maxmin.html">MAX / MIN</a></li>
+  <li><a href="../sql/avg.html">AVG</a></li>
+</ul>
+
+<p>
+※ サブクエリは発展編で詳しく学習予定です。
+</p>
+
+</details>
+
+<div class="page-nav">
+
+<a href="q009.html">← 前の問題</a>
+
+|
+
+<a href="index.html">問題一覧</a>
+
+|
+
+<a href="q011.html">次の問題 →</a>
+
+</div>
+
+</body>
+</html>

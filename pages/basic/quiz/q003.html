@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題003 テーブル設計</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題003</h1>
+
+<p>
+診療科表・医師表・患者表をもとに、患者がどの医師の診察を受けたかを特定できる診療表を考える問題です。
+SQLそのものではなく、データベース設計の考え方を問われています。
+</p>
+
+<img
+  src="../images/quiz/q003/q003_q.png"
+  alt="問題003"
+  class="quiz-image"
+>
+
+<details>
+
+<summary>💡 答え・解説を見る</summary>
+
+<h2>✅ 正解：ア</h2>
+
+<img
+  src="../images/quiz/q003/q003_a.png"
+  alt="問題003 解説"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>📌 この問題のポイント</h2>
+
+<ul>
+  <li>患者が誰の診察を受けたかを特定するには、<strong>医師番号</strong>と<strong>患者番号</strong>が必要です。</li>
+  <li>さらに、同じ患者が複数回受診する可能性があるため、<strong>診察日時</strong>も必要になります。</li>
+  <li>診療科コードだけでは担当医を特定できません。</li>
+</ul>
+
+<hr>
+
+<h2>📚 この問題で覚えたいこと</h2>
+
+<table>
+
+<tr>
+<th>用語</th>
+<th>意味</th>
+</tr>
+
+<tr>
+<td>主キー（Primary Key）</td>
+<td>レコードを一意に識別する項目</td>
+</tr>
+
+<tr>
+<td>外部キー（Foreign Key）</td>
+<td>他のテーブルと関連付ける項目</td>
+</tr>
+
+<tr>
+<td>正規化</td>
+<td>データの重複を減らし、整合性を保つ設計手法</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>💡 実務では？</h2>
+
+<p>
+実務では、売上・注文・社員管理など、ほとんどのシステムで複数のテーブルが関連しています。
+そのため、どの情報を持たせるか（テーブル設計）はSQLを書く前の重要な工程になります。
+</p>
+
+<pre>
+社員テーブル
+↓
+
+部署テーブル
+
+↓
+
+部署IDで関連付け
+</pre>
+
+<p>
+このように、IDを利用してテーブル同士を関連付ける設計は非常によく利用されます。
+</p>
+
+<hr>
+
+<h2>🎯 ワンポイント</h2>
+
+<p>
+SQLを書く力だけでなく、「どんなテーブル設計なら必要な情報を取得できるか」を考える力も重要です。
+基本情報技術者試験では、このようなデータベース設計に関する問題も頻繁に出題されます。
+</p>
+
+</details>
+
+<h2>📖 関連する学習ページ</h2>
+
+<ul>
+  <li><a href="../intro.html">SQLとは</a></li>
+</ul>
+
+<p>
+主キー・外部キー・正規化については、発展編（データベース設計）で詳しく学習予定です。
+</p>
+
+<div class="page-nav">
+
+<a href="q002.html">← 前の問題</a>
+
+|
+
+<a href="index.html">問題一覧</a>
+
+|
+
+<a href="q004.html">次の問題 →</a>
+
+</div>
+
+</body>
+</html>

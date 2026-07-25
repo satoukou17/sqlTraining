@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題007 JOINとCOUNT</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題007</h1>
+
+<p>
+社員表と部門表を結合し、条件に一致するデータ件数を求める問題です。
+テーブル結合・WHERE句・COUNT関数の3つを組み合わせて考える練習になります。
+</p>
+
+<img
+  src="../images/quiz/q007/q007_q.png"
+  alt="問題007"
+  class="quiz-image"
+>
+
+<details>
+
+<summary>💡 答え・解説を見る</summary>
+
+<h2>✅ 正解：3件</h2>
+
+<img
+  src="../images/quiz/q007/q007_a.png"
+  alt="問題007 解説"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>📌 この問題のポイント</h2>
+
+<ul>
+  <li>まず社員表と部門表を部門名で結合します。</li>
+  <li>WHERE句で「フロア = 2」の社員だけを抽出します。</li>
+  <li>最後にCOUNT(*)で、抽出された行数を数えます。</li>
+</ul>
+
+<hr>
+
+<h2>📚 この問題で覚えたいこと</h2>
+
+<table>
+
+<tr>
+<th>キーワード</th>
+<th>内容</th>
+</tr>
+
+<tr>
+<td>COUNT(*)</td>
+<td>条件に一致したレコード数を数える</td>
+</tr>
+
+<tr>
+<td>WHERE</td>
+<td>条件に一致するデータだけを抽出する</td>
+</tr>
+
+<tr>
+<td>JOIN（結合）</td>
+<td>複数テーブルを関連付けて検索する</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>💡 実務では？</h2>
+
+<p>
+件数を求めるSQLは、実務でも非常によく利用されます。
+例えば、部署ごとの社員数や、未処理データの件数などを確認するときに使用します。
+</p>
+
+<pre>
+SELECT COUNT(*)
+FROM employees e
+INNER JOIN departments d
+    ON e.department_id = d.department_id
+WHERE d.floor = 2;
+</pre>
+
+<p>
+ダッシュボードや管理画面では、このような件数取得SQLが頻繁に実行されています。
+</p>
+
+<hr>
+
+<h2>🎯 ワンポイント</h2>
+
+<p>
+SQLを読むときは、次の順番で考えると理解しやすくなります。</p>
+
+<ol>
+<li>FROM（どのテーブルを使う？）</li>
+<li>JOIN（どう結び付ける？）</li>
+<li>WHERE（どのデータを残す？）</li>
+<li>COUNT（最後に何件ある？）</li>
+</ol>
+
+<hr>
+
+<h2>📖 関連する学習ページ</h2>
+
+<ul>
+  <li><a href="../sql/select.html">SELECT文</a></li>
+  <li><a href="../sql/where.html">WHERE句</a></li>
+  <li><a href="../sql/count.html">COUNT関数</a></li>
+</ul>
+
+<p>
+※ テーブル結合（JOIN）の詳しい書き方は、発展編で学習予定です。</p>
+
+</details>
+
+<div class="page-nav">
+
+<a href="q006.html">← 前の問題</a>
+
+|
+
+<a href="index.html">問題一覧</a>
+
+|
+
+<a href="q008.html">次の問題 →</a>
+
+</div>
+
+</body>
+</html>

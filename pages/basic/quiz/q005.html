@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題005 GROUP BYと集計</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題005</h1>
+
+<p>
+GROUP BY句を使用したSQLの実行結果について考える問題です。
+集計関数とGROUP BYがどのように組み合わさるかを理解しましょう。
+</p>
+
+<img
+  src="../images/quiz/q005/q005_q.png"
+  alt="問題005"
+  class="quiz-image"
+>
+
+<details>
+
+<summary>💡 答え・解説を見る</summary>
+
+<h2>✅ 正解：ア</h2>
+
+<img
+  src="../images/quiz/q005/q005_a.png"
+  alt="問題005 解説"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>📌 この問題のポイント</h2>
+
+<ul>
+  <li>GROUP BYは、同じ値を持つデータをグループ化します。</li>
+  <li>COUNT・SUM・AVGなどの集計関数は、各グループごとに計算されます。</li>
+  <li>GROUP BYで指定していない列は、基本的にSELECT句へそのまま書くことはできません。</li>
+</ul>
+
+<hr>
+
+<h2>📚 この問題で覚えたいこと</h2>
+
+<table>
+
+<tr>
+<th>キーワード</th>
+<th>内容</th>
+</tr>
+
+<tr>
+<td>GROUP BY</td>
+<td>同じ値ごとにグループ化する</td>
+</tr>
+
+<tr>
+<td>COUNT()</td>
+<td>件数を数える</td>
+</tr>
+
+<tr>
+<td>SUM()</td>
+<td>合計値を求める</td>
+</tr>
+
+<tr>
+<td>AVG()</td>
+<td>平均値を求める</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>💡 実務では？</h2>
+
+<p>
+売上分析やアクセス解析では、GROUP BYを使ってデータを集計する場面が非常に多くあります。
+</p>
+
+<pre>
+SELECT department,
+       COUNT(*)
+FROM employees
+GROUP BY department;
+</pre>
+
+<p>
+部署ごとの社員数や、商品カテゴリごとの売上件数などを集計するときによく利用されます。
+</p>
+
+<hr>
+
+<h2>🎯 ワンポイント</h2>
+
+<p>
+GROUP BYを見たら、「何ごとに集計しているのか？」を最初に確認する癖を付けましょう。
+試験でも実務でも、集計単位を理解することが重要です。
+</p>
+
+</details>
+
+<h2>📖 関連する学習ページ</h2>
+
+<ul>
+  <li><a href="../sql/groupby.html">GROUP BY</a></li>
+  <li><a href="../sql/count.html">COUNT関数</a></li>
+  <li><a href="../sql/sum.html">SUM関数</a></li>
+  <li><a href="../sql/avg.html">AVG関数</a></li>
+</ul>
+
+<div class="page-nav">
+
+<a href="q004.html">← 前の問題</a>
+
+|
+
+<a href="index.html">問題一覧</a>
+
+|
+
+<a href="q006.html">次の問題 →</a>
+
+</div>
+
+</body>
+</html>

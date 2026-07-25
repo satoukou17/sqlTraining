@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>問題002 表の結合（JOINの考え方）</title>
+  <link rel="stylesheet" href="../../../css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../../../index.html">🏠 ホーム</a> >
+  <a href="../index.html">基礎編</a> >
+  <a href="index.html">SQLクイズ</a>
+</nav>
+
+<h1>📝 問題002</h1>
+
+<p>
+学生表と学部表を利用したSQLの実行結果について考えてみましょう。
+この問題では、SQL文だけでなく「表をどのように結合するか」を理解することがポイントです。
+</p>
+
+<img
+  src="../images/quiz/q002/q002_q.png"
+  alt="問題002"
+  class="quiz-image"
+>
+
+<details>
+
+<summary>💡 答え・解説を見る</summary>
+
+<h2>✅ 正解：ウ</h2>
+
+<img
+  src="../images/quiz/q002/q002_a.png"
+  alt="問題002 解説"
+  class="quiz-image"
+>
+
+<hr>
+
+<h2>📌 この問題のポイント</h2>
+
+<ul>
+  <li>FROMで複数テーブルを指定すると、テーブル同士を結合して検索できる。</li>
+  <li>WHERE句で「所属＝学部名」という条件を指定し、対応する行だけを結び付けている。</li>
+  <li>さらに「学部.住所='新宿'」という条件で絞り込んでいる。</li>
+  <li>最後にSELECTで氏名だけを取得している。</li>
+</ul>
+
+<hr>
+
+<h2>📚 この問題で覚えたいこと</h2>
+
+<table>
+
+<tr>
+<th>キーワード</th>
+<th>内容</th>
+</tr>
+
+<tr>
+<td>FROM</td>
+<td>複数テーブルを指定できる</td>
+</tr>
+
+<tr>
+<td>WHERE</td>
+<td>結合条件・検索条件を書く</td>
+</tr>
+
+<tr>
+<td>結合（JOIN）</td>
+<td>関連するデータ同士を1つの表のように扱う</td>
+</tr>
+
+</table>
+
+<hr>
+
+<h2>💡 実務では？</h2>
+
+<p>
+実務では、1つのテーブルだけで必要な情報が揃うことは少なく、多くの場合は複数のテーブルを結合してデータを取得します。
+</p>
+
+<pre>
+SELECT u.user_name,
+       d.department_name
+FROM users u,
+     departments d
+WHERE u.department_id = d.department_id;
+</pre>
+
+<p>
+このように、社員情報と部署情報などを結合して取得するSQLは非常によく利用されます。
+</p>
+
+<hr>
+
+<h2>🎯 ワンポイント</h2>
+
+<p>
+この問題では古い書き方（FROM テーブルA, テーブルB）が使われていますが、
+実務では <strong>INNER JOIN</strong> を使う書き方の方が一般的です。
+発展編では JOIN 構文について詳しく学習します。
+</p>
+
+</details>
+
+<h2>📖 関連する学習ページ</h2>
+
+<ul>
+  <li><a href="../sql/select.html">SELECT文</a></li>
+  <li><a href="../sql/where.html">WHERE句</a></li>
+</ul>
+
+<p>
+※ この問題ではテーブルを結合しています。
+JOINについては発展編で詳しく学習します。
+</p>
+
+<div class="page-nav">
+
+<a href="q001.html">← 前の問題</a>
+
+|
+
+<a href="index.html">問題一覧</a>
+
+|
+
+<a href="q003.html">次の問題 →</a>
+
+</div>
+
+</body>
+</html>
